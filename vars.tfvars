@@ -1,0 +1,12 @@
+aws_profile                 = "personal"
+region                      = "us-east-1"
+availability_zone           = "us-east-1a"
+vpc_id                      = "vpc-0c0ae8a9eacdcf91a"
+subnet_id                   = "subnet-0ee3da003fec41343"
+ami_id                      = "ami-0cff7528ff583bf9a"
+instance_type               = "t2.micro"
+associate_public_ip_address = true
+keypair_name                = "ec2-key"
+delete_on_termination       = true
+volume_size                 = 8
+volume_type                 = "gp2"
